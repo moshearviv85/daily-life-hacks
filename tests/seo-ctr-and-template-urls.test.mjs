@@ -111,36 +111,31 @@ test("answer-first titles and excerpts keep the on-page USDA numbers", () => {
   const protein = articleFrontmatter("protein-per-serving-beans-chicken-tofu-compared");
   assert.equal(
     protein.title,
-    "Chicken vs Beans vs Tofu: Protein Per Serving (26–35g)",
+    "Chicken vs Tofu Protein per 100g and per Serving",
   );
-  assert.equal(protein.title.length, 54);
+  assert.equal(protein.title.length, 48);
   assert.ok(
     protein.title.length <= 60,
     `protein title too long for SERP: ${protein.title.length}`,
   );
   const proteinTitle = protein.title.toLowerCase();
   assert.ok(
-    proteinTitle.startsWith("chicken vs beans vs tofu"),
-    "protein title should lead with chicken vs beans vs tofu",
+    proteinTitle.startsWith("chicken vs tofu"),
+    "protein title should lead with chicken vs tofu",
   );
   assert.ok(
-    proteinTitle.indexOf("chicken vs beans vs tofu") <
-      proteinTitle.indexOf("protein per serving"),
-    "protein title should put the foods before protein per serving",
+    proteinTitle.indexOf("per 100g") < proteinTitle.indexOf("per serving"),
+    "protein title should put per 100g before per serving",
   );
-  assert.ok(
-    proteinTitle.indexOf("protein per serving") < proteinTitle.indexOf("26"),
-    "protein title should put protein per serving before the chicken gram range",
-  );
-  assert.match(protein.title, /\(26\u201335g\)/);
-  assert.equal(
-    protein.title.includes("26-35g"),
-    false,
-    "protein title should use the en dash already in the cooked chicken range, not a hyphen",
-  );
+  assert.match(protein.title, /per 100g/);
+  assert.match(protein.title, /per Serving/);
   assert.match(protein.title, /[Cc]hicken/);
-  assert.match(protein.title, /[Bb]eans/);
   assert.match(protein.title, /[Tt]ofu/);
+  assert.equal(
+    proteinTitle.includes("beans"),
+    false,
+    "protein title should name chicken and tofu; beans stay in the serving comparison",
+  );
   assert.equal(
     /^which has more protein per serving: chicken, beans, tofu\?$/.test(proteinTitle),
     false,
@@ -151,7 +146,19 @@ test("answer-first titles and excerpts keep the on-page USDA numbers", () => {
     false,
     "protein title should not be the old flat three-way gram SERP",
   );
-  assert.match(proteinRaw, /^dateModified: 2026-11-23$/m);
+  assert.equal(
+    /^chicken vs beans vs tofu: protein per serving \(26[\u2013-]35g\)$/.test(proteinTitle),
+    false,
+    "protein title should not stay on the serving-only SERP",
+  );
+  assert.match(proteinRaw, /^dateModified: 2026-12-08$/m);
+  assert.match(proteinRaw, /^substantiveUpdate: 2026-12-08$/m);
+  assert.match(
+    proteinRaw,
+    /Cooked USDA servings put chicken breast at 26 to 35 grams of protein for 3 to 4 ounces, a cup of black beans at about 15 grams, and tofu at 8 to 20 grams for the same 3 to 4 ounces\. Cooked chicken breast is 31\.0 grams of protein per 100 grams, raw chicken breast is 22\.5 grams per 100 grams, and raw firm tofu is 17\.3 grams per 100 grams\./,
+  );
+  assert.match(proteinRaw, /\| 31\.0 g \|/);
+  assert.match(proteinRaw, /17\.3 g/);
   assert.match(protein.excerpt, /26-35g/);
   assert.match(protein.excerpt, /15g/);
   assert.match(protein.excerpt, /8-20g/);
@@ -2250,9 +2257,9 @@ test("cottage cheese vs Greek yogurt title leads with half-cup protein grams", (
 
   assert.equal(
     page.title,
-    "Cottage Cheese vs Greek Yogurt: Which Has More Protein?",
+    "Cottage Cheese vs Greek Yogurt Protein: 12-14g vs 10-12g",
   );
-  assert.equal(page.title.length, 55);
+  assert.equal(page.title.length, 56);
   assert.ok(
     page.title.length <= 60,
     `cottage vs Greek yogurt title should be ≤60 chars, got ${page.title.length}`,
@@ -2266,11 +2273,17 @@ test("cottage cheese vs Greek yogurt title leads with half-cup protein grams", (
     false,
     "cottage vs Greek yogurt title should not lead with the raw gram pair",
   );
-  assert.match(page.title, /Cottage Cheese vs Greek Yogurt/);
+  assert.match(page.title, /Cottage Cheese vs Greek Yogurt Protein/);
+  assert.match(page.title, /12-14g vs 10-12g/);
   assert.equal(
     /^cottage cheese vs greek yogurt: protein and uses$/.test(titleLower),
     false,
     "cottage vs Greek yogurt title should not stay on the gram-free protein and uses SERP",
+  );
+  assert.equal(
+    /^cottage cheese vs greek yogurt: which has more protein\?$/.test(titleLower),
+    false,
+    "cottage vs Greek yogurt title should not stay on the question SERP",
   );
   assert.equal(
     titleLower.includes("per dollar"),
@@ -2279,12 +2292,17 @@ test("cottage cheese vs Greek yogurt title leads with half-cup protein grams", (
   );
   assert.match(
     raw,
-    /A half cup of cottage cheese carries about 12 to 14 grams of protein against 10 to 12 grams for plain nonfat Greek yogurt\./,
+    /^A half cup of cottage cheese carries about 12 to 14 grams of protein against 10 to 12 grams for plain nonfat Greek yogurt\. The dairy aisle has gotten aggressive\./m,
+  );
+  assert.match(
+    raw,
+    /Per 100 grams, 4% cottage cheese does: 11\.12 grams, against 10\.19 grams for plain nonfat Greek yogurt\./,
   );
   assert.match(raw, /\| Cottage cheese \(4%\) \| 12 to 14 g \| 26\.3 g \|/);
   assert.match(raw, /\| Greek yogurt \(plain, nonfat\) \| 10 to 12 g \| 27\.5 g \|/);
   assert.match(raw, /^date: 2026-04-20$/m);
-  assert.match(raw, /^dateModified: 2026-11-23$/m);
+  assert.match(raw, /^dateModified: 2026-12-08$/m);
+  assert.match(raw, /^substantiveUpdate: 2026-12-08$/m);
 
   assert.equal(
     page.excerpt,
