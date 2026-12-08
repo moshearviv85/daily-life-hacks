@@ -35,7 +35,7 @@ const LATER_UPDATES = {
   "budget-green-split-pea-and-sweet-potato-curry": "2026-11-26",
   "baked-cod-lemon-capers-green-beans": "2026-11-26",
   "baking-sheet-liners-parchment-silicone-when-to-use": "2026-11-25",
-  "best-breakfast-foods-for-sustained-energy": "2026-11-25",
+  "best-breakfast-foods-for-sustained-energy": "2026-12-08",
   "bran-flakes-vs-oatmeal-vs-chia-seeds-fiber-cost": "2026-11-26",
   "best-high-protein-breads-healthy-sandwiches": "2026-11-25",
   "big-flavor-less-salt-citrus-herbs-umami-swaps": "2026-11-25",
@@ -123,6 +123,7 @@ const LATER_UPDATES = {
   "sourdough-discard-vs-baking-powder-and-yeast-cost-per-bake": "2026-11-26",
   "foods-highest-in-protein-per-100-grams": "2026-12-08",
   "popcorn-vs-potato-chips-fiber-comparison": "2026-12-08",
+  "which-dried-beans-have-the-most-protein": "2026-12-08",
 };
 
 /** Title rewrites this file is allowed to carry. Every other title stays on origin/main. */
@@ -255,6 +256,8 @@ test("2026-11-23 stays only on substantive updates; other bumps match 94167b6", 
       "savory-chia-seed-recipes-breakfast",
       "foods-highest-in-protein-per-100-grams",
       "popcorn-vs-potato-chips-fiber-comparison",
+      "best-breakfast-foods-for-sustained-energy",
+      "which-dried-beans-have-the-most-protein",
     ]);
     const expectedTitle = TITLE_UPDATES[article.slug];
     if (expectedTitle) {

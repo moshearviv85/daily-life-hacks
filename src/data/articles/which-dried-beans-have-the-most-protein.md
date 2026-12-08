@@ -1,5 +1,5 @@
 ---
-title: "Which Dried Beans Have the Most Protein? Navy"
+title: "Which Beans Have the Most Protein? Lentils 24.6g"
 excerpt: "Dry navy beans lead the true beans at 22.33 g of protein per 100 g, ahead of black at 21.6 and pinto at 21.42. Lentils beat all of them at 24.63."
 category: "nutrition"
 tags: ["which dried beans have the most protein", "dried beans protein", "beans per 100g", "plant protein", "grocery data"]
@@ -8,7 +8,8 @@ parentPillar: "high-protein-on-a-budget-complete-guide"
 image: "/images/which-dried-beans-have-the-most-protein-main.jpg"
 imageAlt: "Small bowls of dry navy, black, pinto, and chickpea beans lined up on a wooden board"
 date: 2026-07-28
-dateModified: 2026-09-24
+dateModified: 2026-12-08
+substantiveUpdate: 2026-12-08
 author: "David Miller"
 featured: false
 editorsPick: false
@@ -26,6 +27,8 @@ faq:
   - question: "Do dried beans have more protein than canned?"
     answer: "Per 100 grams of what's in your hand, yes, by roughly three and a half times, because canned beans carry water weight. Dry black beans are 21.6 grams per 100 grams and canned black beans 6.03. A whole 15.5 ounce can still holds about 26.5 grams of protein, so the can isn't weak, just wet."
 ---
+
+Dry navy beans lead the true beans at [22.33 g of protein per 100 g](https://fdc.nal.usda.gov/food-details/173745/nutrients), and brown lentils lead the dry pulses at [24.63 g](https://fdc.nal.usda.gov/food-details/172420/nutrients).
 
 Among true dried beans, navy beans carry the most protein at [22.33 grams per 100 grams](https://fdc.nal.usda.gov/food-details/173745/nutrients), followed by black at [21.6](https://fdc.nal.usda.gov/food-details/173734/nutrients) and pinto at [21.42](https://fdc.nal.usda.gov/food-details/175199/nutrients). Widen it to all dry pulses and [brown lentils](https://fdc.nal.usda.gov/food-details/172420/nutrients) take it at 24.63 grams, with green split peas at [23.12](https://fdc.nal.usda.gov/food-details/172428/nutrients). Chickpeas come last of the group at [20.47](https://fdc.nal.usda.gov/food-details/173756/nutrients). The per-100-gram protein ranking of those same foods is also on [foods highest in protein per 100 grams](/foods-highest-in-protein-per-100-grams/).
 
