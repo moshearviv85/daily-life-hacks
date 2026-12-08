@@ -811,7 +811,7 @@ test("per-100g index pages cite the #258 dataset records without a second Datase
       datasetId: `${SITE}/data/protein-per-dollar-2026/#dataset`,
       stat: "TVP led the same study at 52.17 g on a label proxy",
       excerpt:
-        "Foods highest in protein per 100g: TVP 52.17g (label proxy). Exact USDA matches: dry brown lentils 24.63g, drained sardines 24.62g. 49-food July 2026 study.",
+        "Highest protein foods per 100g, cooked vs dry: roasted chicken breast 31.02g, dry lentils 24.63g, cooked lentils 9.02g. 49-food July 2026 study.",
     },
     {
       slug: "best-high-fiber-foods-ranked-by-fiber-content",
@@ -850,12 +850,13 @@ test("per-100g index pages cite the #258 dataset records without a second Datase
     assert.equal(articles.length, 1, `${page.slug} should have one Article node`);
     assert.equal(articles[0].isBasedOn?.["@id"], page.datasetId);
     assert.equal(articles[0].author?.name, "David Miller");
-    assert.equal(articles[0].dateModified?.slice(0, 10), "2026-11-23");
+    const publicDay = page.slug === "foods-highest-in-protein-per-100-grams" ? "2026-12-08" : "2026-11-23";
+    assert.equal(articles[0].dateModified?.slice(0, 10), publicDay);
 
     const lastmod = sitemapEntries().find((entry) => entry.loc === url)?.lastmod ?? "";
     assert.equal(
       lastmod.slice(0, 10),
-      "2026-11-23",
+      publicDay,
       `${page.slug} lastmod should stay on the existing public day`,
     );
   }
