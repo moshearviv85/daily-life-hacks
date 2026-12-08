@@ -48,7 +48,7 @@ const LATER_UPDATES = {
   "easy-one-pot-chicken-and-rice-dinner": "2026-11-26",
   "easy-sourdough-discard-pizza-dough-no-yeast": "2026-11-26",
   "fast-food-meals-with-protein-and-fiber": "2026-11-25",
-  "gluten-free-sourdough-discard-pizza-dough": "2026-11-26",
+  "gluten-free-sourdough-discard-pizza-dough": "2026-12-08",
   "can-you-eat-rice-and-beans-everyday": "2026-11-25",
   "high-fiber-burrito-bowl-meal-prep": "2026-11-25",
   "high-fiber-fast-food-under-500-calories": "2026-11-26",
@@ -130,6 +130,8 @@ const LATER_UPDATES = {
 const TITLE_UPDATES = {
   "canned-beans-vs-dried-beans-nutrition":
     "Canned vs Dried Beans: Protein, Cost and Can-to-Dry Conversion",
+  "gluten-free-sourdough-discard-pizza-dough":
+    "Gluten-Free Sourdough Discard Pizza Crust",
 };
 
 const SUBSTANTIVE_SLUGS = new Set([

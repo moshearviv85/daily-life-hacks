@@ -10,7 +10,9 @@ import { isAiHeroFilename } from "../scripts/lib/ai-image-iptc.mjs";
 
 const ROOT = join(import.meta.dirname, "..");
 const DAY = "2026-11-26";
+const PIZZA_DAY = "2026-12-08";
 const PIZZA = "gluten-free-sourdough-discard-pizza-dough";
+const PIZZA_TITLE = "Gluten-Free Sourdough Discard Pizza Crust";
 const GRAINS = "cheapest-whole-grains-for-fiber-per-dollar";
 const H2 = "Is sourdough discard pizza dough safe for celiac diets, and which gluten-free flour and binder ratio crisps best?";
 const GRAIN_H2 = "Which cookable whole grains give you the most fiber per dollar?";
@@ -108,14 +110,16 @@ test("the gluten-free pizza upgrade keeps the locked card and answers the FDA qu
     cwd: ROOT,
     encoding: "utf8",
   });
-  assert.equal(field(markdown, "title"), field(before, "title"));
+  assert.equal(field(markdown, "title"), PIZZA_TITLE);
+  assert.equal(field(before, "title"), "Gluten Free Sourdough Discard Pizza Dough");
   assert.equal(field(markdown, "excerpt"), field(before, "excerpt"));
   assert.equal(field(markdown, "author"), "David Miller");
   assert.equal(field(before, "author"), "David Miller");
   assert.equal(frontmatter(markdown).includes("ingredientsGrams"), false);
-  assert.equal(field(markdown, "dateModified"), DAY);
-  assert.equal(field(markdown, "substantiveUpdate"), DAY);
-  assert.match(read("tests/substantive-update-datemodified.test.mjs"), new RegExp(`"${PIZZA}": "${DAY}"`));
+  assert.equal(field(markdown, "dateModified"), PIZZA_DAY);
+  assert.equal(field(markdown, "substantiveUpdate"), PIZZA_DAY);
+  assert.match(read("tests/substantive-update-datemodified.test.mjs"), new RegExp(`"${PIZZA}": "${PIZZA_DAY}"`));
+  assert.match(body(markdown), /^The gluten-free sourdough discard pizza crust is gram-weighted/);
   assert.equal(markdown.includes("FAQPage"), false);
   assert.equal(markdown.includes("\u2014"), before.includes("\u2014"));
   assert.ok(body(markdown).includes(`## ${H2}\n`), "missing pizza H2");
