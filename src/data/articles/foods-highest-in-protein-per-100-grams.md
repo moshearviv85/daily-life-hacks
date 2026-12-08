@@ -1,6 +1,6 @@
 ---
-title: "Highest Protein Foods per 100g: TVP 52.17g"
-excerpt: "Foods highest in protein per 100g: TVP 52.17g (label proxy). Exact USDA matches: dry brown lentils 24.63g, drained sardines 24.62g. 49-food July 2026 study."
+title: "Highest Protein Foods per 100g: Top 15, Cooked vs Dry"
+excerpt: "Highest protein foods per 100g, cooked vs dry: roasted chicken breast 31.02g, dry lentils 24.63g, cooked lentils 9.02g. 49-food July 2026 study."
 category: "nutrition"
 tags: ["foods highest in protein", "protein per 100g", "high protein foods", "protein content", "grocery data"]
 cluster: "budget-protein"
@@ -8,8 +8,8 @@ parentPillar: "high-protein-on-a-budget-complete-guide"
 image: "/images/foods-highest-in-protein-per-100-grams-main.jpg"
 imageAlt: "Bags of dry lentils, peanuts, and beans lined up beside a block of cheese and a pack of chicken breast on a counter"
 date: 2026-07-28
-dateModified: 2026-11-23
-substantiveUpdate: 2026-11-23
+dateModified: 2026-12-08
+substantiveUpdate: 2026-12-08
 author: "David Miller"
 featured: false
 editorsPick: false
@@ -28,9 +28,26 @@ faq:
     answer: "No. In our 49-food dataset, the label-sourced TVP row leads the density column at 52.17 g per 100 g but ranks 30th on protein per dollar at 23.4 g per dollar. Whole wheat flour, which has an exact USDA match, leads the value ranking at 96.0 g per dollar. Density and price answer different questions."
 ---
 
-In our July 2026 US price study of 49 grocery foods, the TVP row led at 52.17 grams of protein per 100 grams. That figure is a proxy, not a USDA match: the manufacturer's current 12-gram-per-23-gram label works out to 52.17, and USDA FoodData Central publishes no textured vegetable protein record to check it against. Among rows with an exact USDA food-and-form match in our 49-food study, dry brown lentils led at 24.63, followed by canned sardines in oil, drained, at 24.62. This is a bounded grocery comparison, not a claim about every food sold worldwide.
+In our July 2026 study of 49 foods, the highest protein foods per 100 grams depend on whether the row is dry, raw, or cooked. This is a bounded grocery comparison, not a claim about every food sold worldwide. You wanted the plate, and the old first number was a soy chunk you don't eat by the handful. Roasted chicken breast is 31.02 grams per 100 grams once the water cooks out. The same cut raw is 22.5. Dry brown lentils are 24.63 grams per 100 grams and fall to 9.02 grams boiled, because the pot is mostly water. The 10-row list below is the USDA form you can match to a label.
 
-One thing to get straight before the table. This ranks foods by protein density, not by price. The cheapest-per-dollar question is a different study, and we ran that one separately as the [protein per dollar ranking](/protein-per-dollar-adjusted-for-quality/).
+| Food | Protein g/100 g | Dry/raw vs Cooked | USDA record |
+|---|---:|---|---|
+| Parmesan, hard | 35.75 | As sold | [170848](https://fdc.nal.usda.gov/food-details/170848/nutrients) |
+| Beef jerky, chopped and formed | 33.2 | Dry | [167536](https://fdc.nal.usda.gov/food-details/167536/nutrients) |
+| Chicken breast, meat only, roasted | 31.02 | Cooked | [171477](https://fdc.nal.usda.gov/food-details/171477/nutrients) |
+| Beef top sirloin, lean only, broiled | 30.29 | Cooked | [168635](https://fdc.nal.usda.gov/food-details/168635/nutrients) |
+| Turkey breast, meat only, roasted | 30.13 | Cooked | [171496](https://fdc.nal.usda.gov/food-details/171496/nutrients) |
+| Pumpkin seed kernels, roasted, without salt | 29.84 | As sold | [170557](https://fdc.nal.usda.gov/food-details/170557/nutrients) |
+| Swiss cheese | 26.96 | As sold | [171251](https://fdc.nal.usda.gov/food-details/171251/nutrients) |
+| Sardines, canned in oil, drained | 24.62 | As sold | [175139](https://fdc.nal.usda.gov/food-details/175139/nutrients) |
+| Shrimp, cooked | 23.98 | Cooked | [175180](https://fdc.nal.usda.gov/food-details/175180/nutrients) |
+| Mozzarella, low-moisture part-skim | 23.75 | As sold | [171244](https://fdc.nal.usda.gov/food-details/171244/nutrients) |
+
+The top 15 USDA figures already on this page, in this comparison, are Parmesan 35.75, beef jerky 33.2, roasted chicken breast 31.02, broiled sirloin 30.29, roasted turkey breast 30.13, pumpkin seeds 29.84, Swiss cheese 26.96, dry brown lentils 24.63, drained sardines 24.62, cooked shrimp 23.98, dry red lentils 23.91, mozzarella 23.75, dry green split peas 23.12, cheddar 22.87, and raw chicken breast 22.5. The 10-row list is the as-eaten cut: cheese, jerky, roasted meat, seeds, sardines, and shrimp. Dry lentils, dry split peas, and raw chicken stay in the top 15 of this comparison so you can see the label trap, and they're not the plate.
+
+The TVP proxy row stays in the study table, under this USDA shortlist on purpose. In that July 2026 study of 49 foods it still prints 52.17 grams per 100 grams. That figure is a proxy, not a USDA match: the manufacturer's current 12-gram-per-23-gram label works out to 52.17, and USDA FoodData Central publishes no textured vegetable protein record to check it against. Among rows with an exact USDA food-and-form match in our 49-food study, dry brown lentils led at 24.63, followed by canned sardines in oil, drained, at 24.62. The big table further down is sorted by the recorded number, so the proxy row sits first there. It doesn't belong at the top of this as-eaten list.
+
+One thing to get straight before the 49-food table. This ranks foods by protein density, not by price. The cheapest-per-dollar question is a different study, and we ran that one separately as the [protein per dollar ranking](/protein-per-dollar-adjusted-for-quality/).
 
 | Food | Protein per 100 g | USDA form / status | Price per 100 g | Nutrition source |
 |---|---|---|---|---|

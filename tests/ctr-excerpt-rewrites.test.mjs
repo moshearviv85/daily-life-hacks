@@ -138,8 +138,8 @@ test("description-only and citation edits do not bump the public modified day", 
       substantiveUpdate: "2026-11-23",
     },
     "foods-highest-in-protein-per-100-grams": {
-      dateModified: "2026-11-23",
-      substantiveUpdate: "2026-11-23",
+      dateModified: "2026-12-08",
+      substantiveUpdate: "2026-12-08",
     },
     "best-high-fiber-foods-ranked-by-fiber-content": {
       dateModified: "2026-11-23",

@@ -1,5 +1,5 @@
 ---
-title: "Chips vs Popcorn: Which Has More Fiber?"
+title: "Popcorn vs Chips: Calories, Fiber and Sodium per 100 g"
 excerpt: "Chips vs popcorn calories: potato chips have about 149 per ounce vs 108 in air-popped popcorn, and 0.9g fiber vs 4.1g. USDA FoodData Central."
 category: nutrition
 tags:
@@ -11,14 +11,15 @@ tags:
 image: /images/popcorn-vs-potato-chips-fiber-comparison-main.jpg
 imageAlt: Bowl of air-popped popcorn next to a small pile of potato chips for a fiber comparison
 quickAnswer: >-
-  Ounce for ounce, air-popped popcorn has about 4.1 grams of fiber. Plain salted
-  potato chips have about 0.9 gram. That's roughly 4.7 times the fiber, at about
-  108 calories per ounce versus 149 for chips, per USDA FoodData Central. Per 100
-  calories it's about 3.7 grams versus 0.6. And an ounce of popcorn is about 3.5
-  cups, an actual bowl, while an ounce of chips is about 22 chips. Baked chips
-  don't close the gap: USDA puts them near 1.3 grams of fiber per ounce.
+  Per 100 grams, air-popped popcorn has 387 calories, 14.5 grams of fiber, and 8 mg
+  of sodium. Plain salted potato chips have 532 calories, 3.1 grams of fiber, and
+  527 mg of sodium. Ounce for ounce, air-popped popcorn has about 4.1 grams of
+  fiber and chips have about 0.9 gram, at about 108 calories versus 149. An ounce
+  of popcorn is about 3.5 cups. An ounce of chips is about 22 chips. Baked chips
+  don't close the fiber gap.
 date: 2026-02-07
-dateModified: 2026-09-23
+dateModified: 2026-12-08
+substantiveUpdate: 2026-12-08
 author: "David Miller"
 featured: false
 editorsPick: false
@@ -36,9 +37,20 @@ faq:
   - question: "Are baked potato chips as good as popcorn for fiber?"
     answer: "Baked chips cut the fat, but they don't close the fiber gap. USDA lists plain baked potato chips at 4.8 grams of fiber per 100 grams, which is about 1.3 grams per ounce and roughly 131 calories. Better than the 0.9 gram in fried chips, still well under popcorn's 4.1. Popcorn keeps the fiber lead regardless of how the chips are cooked."
 ---
-Air-popped popcorn has about 108 calories per ounce versus about 149 in plain salted potato chips, and about 4.1 grams of fiber versus 0.9 gram, per USDA FoodData Central. Because popped corn is mostly air by volume, a real bowl of it, 3 cups, runs about 93 calories while the same calorie budget buys you roughly 17 grams of chips, or about 14 of them.
+Air-popped popcorn wins the 100 gram comparison: 387 calories, 14.5 grams of fiber, and 8 mg of sodium, versus 532 calories, 3.1 grams of fiber, and 527 mg of sodium in plain salted potato chips. Air-popped popcorn has about 108 calories per ounce versus about 149 in plain salted potato chips, and about 4.1 grams of fiber versus 0.9 gram, per USDA FoodData Central. Because popped corn is mostly air by volume, a real bowl of it, 3 cups, runs about 93 calories while the same calorie budget buys you roughly 17 grams of chips, or about 14 of them.
 
 That's the comparison in two sentences. The rest is why it works, what it costs, and the one way people ruin it.
+
+Same 100 grams, four snacks. The oil-popped row is homemade popcorn with oil and no salt. Baked chips leave the fryer and still don't catch air-popped on fiber.
+
+| Snack | Calories per 100 g | Fiber per 100 g | Sodium per 100 g | USDA record |
+|---|---:|---:|---:|---|
+| Air-popped popcorn | 387 | 14.5 g | 8 mg | [167959](https://fdc.nal.usda.gov/food-details/167959/nutrients) |
+| Oil-popped popcorn, unsalted | 500 | 10 g | 3 mg | [169861](https://fdc.nal.usda.gov/food-details/169861/nutrients) |
+| Potato chips, plain, salted | 532 | 3.1 g | 527 mg | [169677](https://fdc.nal.usda.gov/food-details/169677/nutrients) |
+| Baked potato chips, plain | 469 | 4.8 g | 536 mg | [2709434](https://fdc.nal.usda.gov/food-details/2709434/nutrients) |
+
+387 calories per 100 grams is where the 108-per-ounce line comes from. An ounce on this page is 28 grams, so 387 scaled to that ounce is about 108. Air-popped, salted chips, and baked chips are the same FoodData Central records already used below. The oil-popped row is [FDC 169861](https://fdc.nal.usda.gov/food-details/169861/nutrients), home-prepared and unsalted. The 500 calories and 10 grams of fiber are the oil. The 3 mg of sodium is what you get before the salt shaker.
 
 ## What do the numbers actually look like?
 

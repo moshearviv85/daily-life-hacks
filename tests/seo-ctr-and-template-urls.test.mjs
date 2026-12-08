@@ -47,18 +47,21 @@ test("answer-first titles and excerpts keep the on-page USDA numbers", () => {
   const popcorn = articleFrontmatter("popcorn-vs-potato-chips-fiber-comparison");
   assert.equal(
     popcorn.title,
-    "Chips vs Popcorn: Which Has More Fiber?",
+    "Popcorn vs Chips: Calories, Fiber and Sodium per 100 g",
   );
-  assert.equal(popcorn.title.length, 39);
+  assert.equal(popcorn.title.length, 54);
   assert.ok(
     popcorn.title.length <= 60,
     `popcorn title too long for SERP: ${popcorn.title.length}`,
   );
   const titleLower = popcorn.title.toLowerCase();
   assert.ok(
-    titleLower.startsWith("chips vs popcorn"),
-    "popcorn title should lead with chips vs popcorn",
+    titleLower.startsWith("popcorn vs chips"),
+    "popcorn title should lead with popcorn vs chips",
   );
+  assert.match(popcorn.title, /Calories/);
+  assert.match(popcorn.title, /Fiber/);
+  assert.match(popcorn.title, /Sodium/);
   assert.equal(
     /^\d/.test(popcorn.title),
     false,
@@ -79,12 +82,9 @@ test("answer-first titles and excerpts keep the on-page USDA numbers", () => {
     false,
     "popcorn title should not be the old flat calorie comparison",
   );
-  assert.equal(
-    titleLower.startsWith("popcorn vs"),
-    false,
-    "popcorn title should not lead popcorn-first and miss chips vs popcorn",
-  );
-  assert.match(popcornRaw, /^dateModified: 2026-09-23$/m);
+  assert.match(popcorn.title, /per 100 g/);
+  assert.match(popcornRaw, /^dateModified: 2026-12-08$/m);
+  assert.match(popcornRaw, /^substantiveUpdate: 2026-12-08$/m);
   assert.match(popcorn.excerpt, /[Cc]hips vs popcorn calories/);
   assert.match(popcorn.excerpt, /108/);
   assert.match(popcorn.excerpt, /149/);
@@ -1537,8 +1537,8 @@ test("protein density title leads with highest protein foods per 100g", () => {
   const titleLower = page.title.toLowerCase();
   const excerptLower = page.excerpt.toLowerCase();
 
-  assert.equal(page.title, "Highest Protein Foods per 100g: TVP 52.17g");
-  assert.equal(page.title.length, 42);
+  assert.equal(page.title, "Highest Protein Foods per 100g: Top 15, Cooked vs Dry");
+  assert.equal(page.title.length, 53);
   assert.ok(
     page.title.length <= 60,
     `protein density title should be ≤60 chars, got ${page.title.length}`,
@@ -1547,11 +1547,12 @@ test("protein density title leads with highest protein foods per 100g", () => {
     titleLower.startsWith("highest protein foods per 100g"),
     "protein density title should lead with highest protein foods per 100g",
   );
-  assert.ok(
-    titleLower.indexOf("highest protein foods per 100g") < titleLower.indexOf("52.17g"),
-    "protein density title should put the ranking query before the 52.17g leader",
+  assert.match(page.title, /Cooked vs Dry/);
+  assert.equal(
+    /52\.17g/.test(page.title),
+    false,
+    "protein density title should not lead the SERP with the TVP proxy",
   );
-  assert.match(page.title, /52\.17g/);
   assert.equal(
     titleLower.includes("study"),
     false,
@@ -1562,18 +1563,26 @@ test("protein density title leads with highest protein foods per 100g", () => {
     false,
     "protein density title should not be the old 49-food study SERP",
   );
-  assert.match(raw, /^dateModified: 2026-11-23$/m);
+  assert.equal(
+    /^highest protein foods per 100g: tvp 52\.17g$/.test(titleLower),
+    false,
+    "protein density title should not be the TVP-led SERP",
+  );
+  assert.match(raw, /^dateModified: 2026-12-08$/m);
+  assert.match(raw, /^substantiveUpdate: 2026-12-08$/m);
 
-  assert.match(page.excerpt, /[Ff]oods highest in protein/);
-  assert.match(page.excerpt, /52\.17g/);
-  assert.match(page.excerpt, /proxy/i);
+  assert.match(page.excerpt, /[Hh]ighest protein foods per 100g/);
+  assert.match(page.excerpt, /cooked vs dry/i);
+  assert.match(page.excerpt, /31\.02g/);
   assert.match(page.excerpt, /24\.63g/);
-  assert.match(page.excerpt, /24\.62g/);
+  assert.match(page.excerpt, /9\.02g/);
+  assert.match(page.excerpt, /49-food/);
   assert.match(page.excerpt, /July 2026/);
   assert.ok(
-    excerptLower.indexOf("foods highest in protein") < excerptLower.indexOf("52.17g"),
+    excerptLower.indexOf("highest protein foods per 100g") < excerptLower.indexOf("31.02g"),
     "protein density meta should put the ranking query before the table numbers",
   );
+  assert.ok(page.excerpt.length <= 160, `protein density meta too long: ${page.excerpt.length}`);
 });
 
 test("cauliflower pizza crust title leads with is it high in fiber", () => {
