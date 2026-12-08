@@ -1,5 +1,5 @@
 ---
-title: "Breakfast Foods for Sustained Energy"
+title: "High-Energy Breakfast Foods: Protein and Fiber Pairings"
 excerpt: "Two eggs have about 13 g protein, a cup of cooked oatmeal has 4 g fiber, and 7 oz plain Greek yogurt has about 20 g protein. Pair them so breakfast lasts."
 quickAnswer: >-
   Choose one protein such as eggs, plain Greek yogurt, cottage cheese, or beans;
@@ -15,8 +15,8 @@ tags:
 image: /images/best-breakfast-foods-for-sustained-energy-main.jpg
 imageAlt: Breakfast plate with eggs, whole grain toast, and fruit
 date: 2026-03-15
-dateModified: 2026-11-25
-substantiveUpdate: 2026-11-25
+dateModified: 2026-12-08
+substantiveUpdate: 2026-12-08
 author: "David Miller"
 featured: false
 editorsPick: false

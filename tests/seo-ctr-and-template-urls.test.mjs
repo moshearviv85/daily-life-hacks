@@ -2412,15 +2412,15 @@ test("breakfast energy title drops the leading Best superlative", () => {
   assert.ok(title, "best-breakfast-foods-for-sustained-energy is missing a quoted title");
   const titleLower = title.toLowerCase();
 
-  assert.equal(title, "Breakfast Foods for Sustained Energy");
-  assert.equal(title.length, 36);
+  assert.equal(title, "High-Energy Breakfast Foods: Protein and Fiber Pairings");
+  assert.equal(title.length, 55);
   assert.ok(
     title.length <= 60,
     `breakfast energy title should be ≤60 chars, got ${title.length}`,
   );
   assert.ok(
-    titleLower.startsWith("breakfast foods for sustained energy"),
-    "breakfast energy title should lead with breakfast foods for sustained energy",
+    titleLower.startsWith("high-energy breakfast foods"),
+    "breakfast energy title should lead with high-energy breakfast foods",
   );
   assert.equal(
     titleLower.startsWith("best "),
@@ -2438,8 +2438,54 @@ test("breakfast energy title drops the leading Best superlative", () => {
     "breakfast energy title should not be the old Best breakfast foods SERP",
   );
   assert.match(raw, /^date: 2026-03-15$/m);
-  assert.match(raw, /^dateModified: 2026-11-25$/m);
-  assert.match(raw, /^substantiveUpdate: 2026-11-25$/m);
+  assert.match(raw, /^dateModified: 2026-12-08$/m);
+  assert.match(raw, /^substantiveUpdate: 2026-12-08$/m);
+  assert.match(raw, /^author: "David Miller"$/m);
+  assert.equal(raw.includes("FAQPage"), false);
+  assert.doesNotMatch(raw, /\]\([^)]*\.csv/);
+  assert.doesNotMatch(raw, /\]\([^)]*#/);
+  assert.match(raw, /include some protein and fiber/);
+});
+
+test("dried bean protein title names lentils and stays inside 60 characters", () => {
+  const raw = readFileSync(
+    join(ROOT, "src/data/articles/which-dried-beans-have-the-most-protein.md"),
+    "utf8",
+  );
+  const title = raw.match(/^title:\s*"([^"]+)"/m)?.[1];
+  assert.ok(title, "which-dried-beans-have-the-most-protein is missing a quoted title");
+  const titleLower = title.toLowerCase();
+
+  assert.equal(title, "Which Beans Have the Most Protein? Lentils 24.6g");
+  assert.equal(title.length, 48);
+  assert.ok(
+    title.length <= 60,
+    `dried bean protein title should be ≤60 chars, got ${title.length}`,
+  );
+  assert.ok(
+    titleLower.startsWith("which beans have the most protein"),
+    "dried bean protein title should lead with which beans have the most protein",
+  );
+  assert.match(title, /Lentils 24\.6g/);
+  assert.equal(
+    /navy$/.test(titleLower),
+    false,
+    "dried bean protein title should not end on a dangling Navy",
+  );
+  assert.match(raw, /^date: 2026-07-28$/m);
+  assert.match(raw, /^dateModified: 2026-12-08$/m);
+  assert.match(raw, /^substantiveUpdate: 2026-12-08$/m);
+  assert.match(raw, /^author: "David Miller"$/m);
+  assert.equal(raw.includes("FAQPage"), false);
+  assert.doesNotMatch(raw, /\]\([^)]*\.csv/);
+  assert.doesNotMatch(raw, /\]\([^)]*#/);
+  assert.match(
+    raw,
+    /Dry navy beans lead the true beans at \[22\.33 g of protein per 100 g\]\(https:\/\/fdc\.nal\.usda\.gov\/food-details\/173745\/nutrients\), and brown lentils lead the dry pulses at \[24\.63 g\]\(https:\/\/fdc\.nal\.usda\.gov\/food-details\/172420\/nutrients\)\./,
+  );
+  assert.match(raw, /https:\/\/fdc\.nal\.usda\.gov\/food-details\/173745\/nutrients/);
+  assert.match(raw, /https:\/\/fdc\.nal\.usda\.gov\/food-details\/172420\/nutrients/);
+  assert.match(raw, /\| \[Brown lentils\]/);
 });
 
 test("low cost protein families title drops the leading Best superlative", () => {

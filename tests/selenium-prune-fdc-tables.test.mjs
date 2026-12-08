@@ -194,12 +194,23 @@ test("contextual links stay canonical and do not move dateModified", () => {
   for (const [path, href, anchor] of LINK_SOURCES) {
     const markdown = read(path);
     const before = gitShow(path);
-    assert.equal(frontmatter(markdown), frontmatter(before), `${path} changed frontmatter`);
-    assert.equal(
-      extractFrontmatterField(markdown, "dateModified"),
-      extractFrontmatterField(before, "dateModified"),
-      `${path} moved dateModified`,
-    );
+    // The dried-bean protein page is a title and answer update on 2026-12-08.
+    // The selenium link stays. The other sources are still link-only.
+    if (path.endsWith("which-dried-beans-have-the-most-protein.md")) {
+      assert.equal(
+        extractFrontmatterField(markdown, "title"),
+        "Which Beans Have the Most Protein? Lentils 24.6g",
+      );
+      assert.equal(extractFrontmatterField(markdown, "dateModified"), "2026-12-08");
+      assert.equal(extractFrontmatterField(markdown, "substantiveUpdate"), "2026-12-08");
+    } else {
+      assert.equal(frontmatter(markdown), frontmatter(before), `${path} changed frontmatter`);
+      assert.equal(
+        extractFrontmatterField(markdown, "dateModified"),
+        extractFrontmatterField(before, "dateModified"),
+        `${path} moved dateModified`,
+      );
+    }
     assert.equal(extractFrontmatterField(markdown, "author"), "David Miller");
     const links = [...markdown.matchAll(/\[([^\]]+)\]\(([^)\s]+)\)/g)].filter((match) => match[2] === href);
     assert.ok(links.some((match) => match[1] === anchor), `${path} missing "${anchor}" -> ${href}`);
