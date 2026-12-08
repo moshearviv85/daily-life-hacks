@@ -111,7 +111,8 @@ test("the gluten-free pizza upgrade keeps the locked card and answers the FDA qu
     encoding: "utf8",
   });
   assert.equal(field(markdown, "title"), PIZZA_TITLE);
-  assert.equal(field(before, "title"), "Gluten Free Sourdough Discard Pizza Dough");
+  // #342 landed this title on main, so origin/main matches the branch.
+  assert.equal(field(before, "title"), PIZZA_TITLE);
   assert.equal(field(markdown, "excerpt"), field(before, "excerpt"));
   assert.equal(field(markdown, "author"), "David Miller");
   assert.equal(field(before, "author"), "David Miller");

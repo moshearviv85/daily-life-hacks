@@ -11,7 +11,7 @@ const ROOT = join(import.meta.dirname, "..");
 const DAY = "2026-11-26";
 const DAIRY = "cottage-cheese-vs-greek-yogurt-vs-eggs-protein-cost";
 const THAW = "how-long-do-thawed-frozen-vegetables-last-in-the-fridge";
-const EXISTING_TITLE = "Cottage Cheese vs Greek Yogurt: Which Has More Protein?";
+const EXISTING_TITLE = "Cottage Cheese vs Greek Yogurt Protein: 12-14g vs 10-12g";
 
 const DAIRY_FOODS = [
   "Eggs (large)",

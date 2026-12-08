@@ -59,6 +59,7 @@ const LATER_UPDATES = {
   "high-protein-overnight-oats-chia-greek-yogurt": "2026-11-26",
   "sheet-pan-chicken-thighs-and-chickpeas-high-protein": "2026-11-26",
   "protein-per-dollar-2017-to-2026-bls-trends": "2026-11-26",
+  "protein-per-serving-beans-chicken-tofu-compared": "2026-12-08",
   "sourdough-discard-buttermilk-substitute": "2026-11-25",
   "high-protein-high-fiber-meals-for-weight-loss": "2026-11-25",
   "low-sodium-budget-foods-ranked": "2026-11-25",
@@ -98,6 +99,7 @@ const LATER_UPDATES = {
   "is-splitting-grocery-trips-worth-the-gas": "2026-11-26",
   "low-sodium-high-protein-foods-per-dollar": "2026-11-26",
   "cheapest-dairy-and-soy-protein-per-dollar": "2026-11-26",
+  "cottage-cheese-vs-greek-yogurt-protein-uses": "2026-12-08",
   "cottage-cheese-vs-greek-yogurt-vs-eggs-protein-cost": "2026-11-26",
   "cheapest-frozen-vegetables-for-fiber-and-protein": "2026-11-26",
   "cheapest-high-fiber-fruits-and-vegetables": "2026-11-26",
@@ -132,6 +134,10 @@ const TITLE_UPDATES = {
     "Canned vs Dried Beans: Protein, Cost and Can-to-Dry Conversion",
   "gluten-free-sourdough-discard-pizza-dough":
     "Gluten-Free Sourdough Discard Pizza Crust",
+  "cottage-cheese-vs-greek-yogurt-protein-uses":
+    "Cottage Cheese vs Greek Yogurt Protein: 12-14g vs 10-12g",
+  "protein-per-serving-beans-chicken-tofu-compared":
+    "Chicken vs Tofu Protein per 100g and per Serving",
 };
 
 const SUBSTANTIVE_SLUGS = new Set([
@@ -141,7 +147,6 @@ const SUBSTANTIVE_SLUGS = new Set([
   "best-way-to-cook-baked-potatoes",
   "cheap-chicken-casserole-meals-large-families",
   "crispy-roasted-chickpeas-high-fiber-snack",
-  "cottage-cheese-vs-greek-yogurt-protein-uses",
   "easy-cold-summer-pasta-salad-potlucks",
   "healthy-blue-collar-lunch-ideas-men",
   "healthy-homemade-dumpling-wrapper-recipe",
@@ -155,7 +160,6 @@ const SUBSTANTIVE_SLUGS = new Set([
   "meal-prep-for-beginners-complete-system",
   "prebiotic-foods-beyond-the-buzzwords",
   "protein-per-dollar-adjusted-for-quality",
-  "protein-per-serving-beans-chicken-tofu-compared",
   "quick-20-minute-high-fiber-meals-for-busy-days",
   "sheet-pan-breakfast-hash-with-eggs-and-sweet-potatoes",
   "sourdough-discard-recipes-no-yeast",
@@ -340,7 +344,7 @@ test("2026-11-23 stays only on substantive updates; other bumps match 94167b6", 
       return Boolean(before) && extractFrontmatterField(before, "dateModified") === TODAY;
     }),
   );
-  assert.equal(stillToday.length, 29, `pages still on ${TODAY}`);
+  assert.equal(stillToday.length, 27, `pages still on ${TODAY}`);
   // Measured against 84702a37, not origin/main. #252 is already on main, so
   // a comparison with origin/main is 0 and cannot see a later re-bump.
   // The yogurt fiber answer is the extra 2026-11-23 page on this branch.
@@ -376,15 +380,20 @@ test("2026-11-23 stays only on substantive updates; other bumps match 94167b6", 
   // stillToday was 30 and the restored count stays 66.
   // The per-100g protein page left this day for the 2026-12-08 cooked-vs-dry
   // shortlist. Its baseline was already 2026-11-23, so it drops out of
-  // stillToday and stays out of restored. stillToday is 29.
-  assert.equal(restored.length, 66, "pages restored off 2026-11-23");
+  // stillToday and stays out of restored. stillToday was 29.
+  // Cottage cheese vs Greek yogurt and the chicken/tofu serving page left
+  // this day for the 2026-12-08 title and lead refresh. Their 94167b6
+  // baselines were 2026-10-01 and 2026-09-23, and 84702a37 already had them
+  // on 2026-11-23, so leaving that day adds both to restored. stillToday
+  // is 27 and restored is 68.
+  assert.equal(restored.length, 68, "pages restored off 2026-11-23");
 });
 
 test("restored and substantive pages render the honest Updated day", () => {
   const cases = [
     // eat-healthy is noindex, so it does not emit Article JSON-LD.
     ["artichoke-recipes-for-gut-health", "2026-09-23"],
-    ["cottage-cheese-vs-greek-yogurt-protein-uses", TODAY],
+    ["cottage-cheese-vs-greek-yogurt-protein-uses", "2026-12-08"],
     ["what-30-grams-of-fiber-costs-per-day", TODAY],
     ["protein-per-dollar-adjusted-for-quality", TODAY],
     ["how-to-keep-sandwiches-from-getting-soggy", "2026-11-26"],

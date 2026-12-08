@@ -1,5 +1,5 @@
 ---
-title: "Chicken vs Beans vs Tofu: Protein Per Serving (26–35g)"
+title: "Chicken vs Tofu Protein per 100g and per Serving"
 excerpt: "Chicken breast has 26-35g protein per 3-4 oz vs about 15g in a cup of black beans vs 8-20g in tofu. USDA FoodData Central, cooked servings."
 quickAnswer: >-
   Chicken wins per serving, but the gap is smaller than most comparisons make it
@@ -7,15 +7,16 @@ quickAnswer: >-
   protein, a cup of cooked lentils at about 18, and a cup of cooked black beans
   at about 15. Tofu is the wild card: 3 to 4 ounces runs about 8 to 11 grams for
   a typical US extra firm block, up to 20 grams for USDA's calcium sulfate firm
-  tofu. Watch the basis too. Raw chicken breast is 22.5 grams per 100 grams;
-  cooked, it's 31.
+  tofu. Watch the basis too. Cooked chicken breast is 31.0 grams of protein per
+  100 grams, raw chicken breast is 22.5 grams per 100 grams, and raw firm tofu
+  is 17.3 grams per 100 grams.
 category: "nutrition"
 tags: ["ProteinGuide", "MealPlanning", "PantryStaples", "BalancedMeals", "NutritionBasics"]
 image: "/images/protein-per-serving-beans-chicken-tofu-compared-main.jpg"
 imageAlt: "Plate with chicken tofu beans and grains arranged as protein portion examples"
 date: 2026-04-07
-dateModified: 2026-11-23
-substantiveUpdate: 2026-11-23
+dateModified: 2026-12-08
+substantiveUpdate: 2026-12-08
 publishAt: 2026-04-09T00:00:00.000Z
 author: "David Miller"
 featured: false
@@ -47,7 +48,7 @@ faq:
     answer: "Slightly. Eggs cost about $0.73 for 25 grams of protein and plain nonfat Greek yogurt about $0.91. That is 34.4 grams per dollar against 27.5, about 1.3 times, close enough that a sale flips the result."
 ---
 
-Cooked USDA servings put chicken breast at 26 to 35 grams of protein for 3 to 4 ounces, a cup of black beans at about 15 grams, and tofu at 8 to 20 grams for the same 3 to 4 ounces. That's the comparison. The rest is the named records, the raw-versus-cooked trap, and why tofu swings so hard.
+Cooked USDA servings put chicken breast at 26 to 35 grams of protein for 3 to 4 ounces, a cup of black beans at about 15 grams, and tofu at 8 to 20 grams for the same 3 to 4 ounces. Cooked chicken breast is 31.0 grams of protein per 100 grams, raw chicken breast is 22.5 grams per 100 grams, and raw firm tofu is 17.3 grams per 100 grams. That's the comparison. The rest is the named records, the raw-versus-cooked trap, and why tofu swings so hard.
 
 ## USDA reference values (per 100 g)
 
