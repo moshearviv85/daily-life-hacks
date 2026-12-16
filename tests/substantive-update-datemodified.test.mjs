@@ -40,6 +40,7 @@ const LATER_UPDATES = {
   "best-high-protein-breads-healthy-sandwiches": "2026-11-25",
   "big-flavor-less-salt-citrus-herbs-umami-swaps": "2026-11-25",
   "boneless-vs-bone-in-chicken-and-beef-protein-cost": "2026-11-26",
+  "cheap-chicken-casserole-meals-large-families": "2026-12-16",
   "chia-pudding-variations-for-breakfast": "2026-11-26",
   "costco-rotisserie-chicken-meal-ideas-dinner": "2026-11-25",
   "cost-of-50g-protein-and-30g-fiber-per-day": "2026-11-26",
@@ -132,6 +133,8 @@ const LATER_UPDATES = {
 const TITLE_UPDATES = {
   "canned-beans-vs-dried-beans-nutrition":
     "Canned vs Dried Beans: Protein, Cost and Can-to-Dry Conversion",
+  "cheap-chicken-casserole-meals-large-families":
+    "Easy Chicken Casserole for Large Family Gatherings",
   "gluten-free-sourdough-discard-pizza-dough":
     "Gluten-Free Sourdough Discard Pizza Crust",
   "cottage-cheese-vs-greek-yogurt-protein-uses":
@@ -145,7 +148,6 @@ const SUBSTANTIVE_SLUGS = new Set([
   "best-high-fiber-foods-ranked-by-fiber-content",
   "best-way-to-cook-a-pork-tenderloin",
   "best-way-to-cook-baked-potatoes",
-  "cheap-chicken-casserole-meals-large-families",
   "crispy-roasted-chickpeas-high-fiber-snack",
   "easy-cold-summer-pasta-salad-potlucks",
   "healthy-blue-collar-lunch-ideas-men",
@@ -344,7 +346,7 @@ test("2026-11-23 stays only on substantive updates; other bumps match 94167b6", 
       return Boolean(before) && extractFrontmatterField(before, "dateModified") === TODAY;
     }),
   );
-  assert.equal(stillToday.length, 27, `pages still on ${TODAY}`);
+  assert.equal(stillToday.length, 26, `pages still on ${TODAY}`);
   // Measured against 84702a37, not origin/main. #252 is already on main, so
   // a comparison with origin/main is 0 and cannot see a later re-bump.
   // The yogurt fiber answer is the extra 2026-11-23 page on this branch.
@@ -385,7 +387,11 @@ test("2026-11-23 stays only on substantive updates; other bumps match 94167b6", 
   // this day for the 2026-12-08 title and lead refresh. Their 94167b6
   // baselines were 2026-10-01 and 2026-09-23, and 84702a37 already had them
   // on 2026-11-23, so leaving that day adds both to restored. stillToday
-  // is 27 and restored is 68.
+  // was 27 and restored is 68.
+  // The large-family chicken casserole left this day for the 2026-12-16
+  // gathering-query snippet. Its 94167b6 baseline was 2026-07-12, and
+  // 84702a37 still had 2026-07-12, so leaving 2026-11-23 drops stillToday
+  // and stays out of restored. stillToday is 26 and restored stays 68.
   assert.equal(restored.length, 68, "pages restored off 2026-11-23");
 });
 

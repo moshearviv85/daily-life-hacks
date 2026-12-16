@@ -227,8 +227,8 @@ test("contextual freezer links do not move source dates or use anchors", () => {
 
   assert.equal(field(plan, "dateModified"), "2026-07-16");
   assert.equal(field(plan, "substantiveUpdate"), undefined);
-  assert.equal(field(casserole, "dateModified"), "2026-11-23");
-  assert.equal(field(casserole, "substantiveUpdate"), "2026-11-23");
+  assert.equal(field(casserole, "dateModified"), "2026-12-16");
+  assert.equal(field(casserole, "substantiveUpdate"), "2026-12-16");
   assert.equal(field(lettuce, "dateModified"), "2026-08-01");
   assert.equal(field(lettuce, "substantiveUpdate"), undefined);
   assert.equal(field(waste, "dateModified"), "2026-07-20");
