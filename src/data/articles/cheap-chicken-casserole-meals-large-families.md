@@ -1,6 +1,6 @@
 ---
-title: Cheap Chicken Casserole Meals for Large Families
-excerpt: "Feed a crowd without shredding the grocery budget. These cheap chicken casserole meals for large families stretch rice, leftovers, and one 9x13 pan"
+title: Easy Chicken Casserole for Large Family Gatherings
+excerpt: "Easy meals for large family gatherings: this chicken and rice casserole fills one 9x13 pan, serves 8, and takes 15 minutes of prep plus a 35-minute bake."
 category: recipes
 tags:
 - chicken casserole
@@ -11,8 +11,8 @@ tags:
 image: "/images/cheap-chicken-casserole-meals-large-families-main.jpg"
 imageAlt: Golden chicken and rice casserole in a glass 9x13 dish with a browned cracker topping
 date: 2026-04-28
-dateModified: 2026-11-23
-substantiveUpdate: 2026-11-23
+dateModified: 2026-12-16
+substantiveUpdate: 2026-12-16
 author: "David Miller"
 featured: false
 editorsPick: false
@@ -88,6 +88,8 @@ faq:
   - question: "Can I use leftover rotisserie chicken?"
     answer: "That's one of the best uses for it. Strip every usable scrap, mix with rice and sauce, and you've got dinner without cooking meat from scratch on a school night. Save the bones for stock if you have the energy. If you don't, dinner still counts."
 ---
+
+An easy meal for a large family gathering: this chicken and rice casserole fills one 9x13 pan, serves 8, and takes 15 minutes of prep plus a 35-minute bake.
 
 I used to think "large family" was a relative term until I watched my sister feed four teenagers and a husband who eats like he's training for something unnamed. By Tuesday the grocery budget looked like it went through a paper shredder. If you're in that boat, you already know the only thing standing between you and takeout surrender is often a 9x13 glass dish.
 
