@@ -66,6 +66,7 @@ test("printables hub is an indexable collection page with a chart hero", async (
     "/printables/weekly-grocery-budget-planner/",
     "/printables/bean-conversion-card/",
     "/printables/fridge-life-card/",
+    "/printables/food-safety-two-hour-rule-chart/",
     "/printables/smoke-point-chart/",
     "/printables/sourdough-discard-grams-cheat-sheet/",
   ]) {
@@ -158,6 +159,7 @@ test("built sitemap includes both new pages when dist exists", () => {
   assert.match(xml, /https:\/\/www\.daily-life-hacks\.com\/tools\/protein-per-dollar-calculator\/</);
   const hubHtml = readFileSync(join(ROOT, "dist/printables/index.html"), "utf8");
   assert.equal(hubHtml.includes("FAQPage"), false);
+  assert.match(hubHtml, /href="\/printables\/food-safety-two-hour-rule-chart\/"/);
   for (const slug of GUARDED) {
     const exists = existsSync(join(ROOT, "src/data/articles", `${slug}.md`));
     assert.equal(hubHtml.includes(`/${slug}/`), exists, slug);
